@@ -1,0 +1,13 @@
+# Versiones con las que se ejecutaron y verificaron notebook_final.ipynb y evaluacion_errores_sesgo.ipynb (Python 3.12).
+# scikit-learn 1.7.2 reproduce exactamente las cifras del artículo; otras versiones dan diferencias en la cuarta cifra decimal.
+numpy==2.2.6
+pandas==2.3.3
+scikit-learn==1.7.2
+threadpoolctl==3.8.0
+matplotlib==3.11.2
+pyarrow==26.0.1
+sqlalchemy>=2.0
+psycopg2-binary>=2.9
+python-dotenv>=1.0
+jupyter>=1.0
+nbconvert>=7.0
